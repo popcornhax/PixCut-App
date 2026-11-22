@@ -24,3 +24,13 @@ backgrounds/aiart-background.jpg
 
 # test/personal image and vector files
 tests/
+
+# Firmware development and unpublished research belong outside this public app.
+.venv-flasher/
+/firmware/
+/tools/
+/migration/
+/docs/firmware-*.md
+/docs/cricut-stickerpix.md
+/docs/stixcut-calibration-readback.md
+/docs/*-fcc*.png
